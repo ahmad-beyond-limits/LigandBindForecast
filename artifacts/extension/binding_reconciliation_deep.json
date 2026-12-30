@@ -1,0 +1,28 @@
+{
+  "n_trajectories": 491,
+  "published_count_in_experiment_md": 187,
+  "rmsd_9heavy_sym": {
+    "unique_trajectories_lt_2A": 71,
+    "unique_trajectories_lt_3A": 73,
+    "unique_trajectories_lt_5A": 127,
+    "episodes_lt2_exit3": 86,
+    "episodes_lt2_exit4": 73,
+    "episodes_lt2_exit5": 71,
+    "episodes_lt2_exit10": 71,
+    "total_frames_lt_2A": 32785,
+    "pocket_dist_episodes_lt5_exit10": 216,
+    "pocket_dist_trajs_lt5": 163,
+    "multi_episode_trajs_lt2_exit4": [
+      {
+        "traj_id": "I17R3-NATHAN_bennop-RND5010_4.filtered",
+        "episodes": 2,
+        "min_rmsd": 0.348
+      },
+      {
+        "traj_id": "I47R6-NATHAN_bennop-RND2639_4.filtered",
+        "episodes": 2,
+        "min_rmsd": 0.194
+      }
+    ]
+  }
+}

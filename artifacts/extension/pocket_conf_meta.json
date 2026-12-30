@@ -1,0 +1,24 @@
+{
+  "feature_names": [
+    "pocket_ca_rmsd_a",
+    "pocket_heavy_rmsd_a",
+    "pocket_sidechain_rmsd_a",
+    "pocket_rg_a",
+    "gate_gly216_ser190_a",
+    "gate_cys191_cys220_a",
+    "gate_asp189_gly219_a",
+    "gate_trp215_his57_a"
+  ],
+  "pocket_res_count": 22,
+  "pocket_ca_atoms": 22,
+  "pocket_heavy_atoms": 160,
+  "pocket_sidechain_atoms": 72,
+  "pocket_heavy_rmsd_quantiles_A": {
+    "min": 0.46,
+    "q33": 1.002,
+    "median": 1.088,
+    "q67": 1.175,
+    "p95": 1.643,
+    "max": 3.947
+  }
+}

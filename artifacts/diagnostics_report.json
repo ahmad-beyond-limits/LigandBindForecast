@@ -1,0 +1,123 @@
+{
+  "weighted_threshold_free_diagnostics": [
+    {
+      "model": "A_distance",
+      "mode": "weighted_scale_pos_weight",
+      "frame_roc_auc": 0.8019,
+      "frame_pr_auc": 0.297,
+      "traj_max_roc_auc": 0.9415,
+      "brier_score": 0.14071,
+      "log_loss": 0.4616,
+      "mean_pred_prob": 0.3351,
+      "base_pos_rate": 0.0163
+    },
+    {
+      "model": "B_structure",
+      "mode": "weighted_scale_pos_weight",
+      "frame_roc_auc": 0.8025,
+      "frame_pr_auc": 0.3371,
+      "traj_max_roc_auc": 0.9571,
+      "brier_score": 0.11198,
+      "log_loss": 0.3832,
+      "mean_pred_prob": 0.2786,
+      "base_pos_rate": 0.0163
+    },
+    {
+      "model": "C_motion",
+      "mode": "weighted_scale_pos_weight",
+      "frame_roc_auc": 0.7856,
+      "frame_pr_auc": 0.3291,
+      "traj_max_roc_auc": 0.9525,
+      "brier_score": 0.09764,
+      "log_loss": 0.3411,
+      "mean_pred_prob": 0.2475,
+      "base_pos_rate": 0.0163
+    },
+    {
+      "model": "D_shuffled_motion",
+      "mode": "weighted_scale_pos_weight",
+      "frame_roc_auc": 0.7991,
+      "frame_pr_auc": 0.3346,
+      "traj_max_roc_auc": 0.9577,
+      "brier_score": 0.10346,
+      "log_loss": 0.3602,
+      "mean_pred_prob": 0.2628,
+      "base_pos_rate": 0.0163
+    },
+    {
+      "model": "E_historical_avg",
+      "mode": "weighted_scale_pos_weight",
+      "frame_roc_auc": 0.7953,
+      "frame_pr_auc": 0.3041,
+      "traj_max_roc_auc": 0.9561,
+      "brier_score": 0.04966,
+      "log_loss": 0.1857,
+      "mean_pred_prob": 0.1292,
+      "base_pos_rate": 0.0163
+    }
+  ],
+  "feature_importances": {
+    "C_motion_2ns_top15_gain": [
+      {
+        "feature": "rmsd_curr",
+        "gain": 56678.37
+      },
+      {
+        "feature": "dist_pocket_a",
+        "gain": 48687.65
+      },
+      {
+        "feature": "contact_SER190",
+        "gain": 34646.82
+      },
+      {
+        "feature": "com_x",
+        "gain": 13673.37
+      },
+      {
+        "feature": "path_len",
+        "gain": 12902.11
+      },
+      {
+        "feature": "ax_path",
+        "gain": 12833.15
+      },
+      {
+        "feature": "com_y",
+        "gain": 11217.98
+      },
+      {
+        "feature": "com_z",
+        "gain": 10685.25
+      },
+      {
+        "feature": "net_disp",
+        "gain": 6733.03
+      },
+      {
+        "feature": "straightness",
+        "gain": 6692.37
+      },
+      {
+        "feature": "axis_cos",
+        "gain": 6251.29
+      },
+      {
+        "feature": "d_slope",
+        "gain": 5926.11
+      },
+      {
+        "feature": "d_half",
+        "gain": 5912.0
+      },
+      {
+        "feature": "contact_pocket_cnt",
+        "gain": 5236.65
+      },
+      {
+        "feature": "plane_cos",
+        "gain": 4056.99
+      }
+    ]
+  }
+}

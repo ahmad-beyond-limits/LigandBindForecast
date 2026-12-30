@@ -1,0 +1,29 @@
+# Raw trajectory archives and extracted simulations (Zenodo 8249902)
+gpugrid-trajs.tar
+gpugrid-trajs/
+*.xtc
+*.trr
+*.dcd
+*.part
+
+# Large regenerated binary caches
+artifacts/cache/
+artifacts/extension/pocket_conf/
+artifacts/replay_scores.npz
+
+# Python virtual environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Temporary download helpers / logs
+download_gpugrid.*
+download_status.log
+download_progress.txt
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

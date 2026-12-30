@@ -1,0 +1,6 @@
+variant,n_features,log_loss,brier,pr_auc,roc_auc,timely_at_10fa
+L5_full_with_rmsd_and_orient,40,0.06113,0.01264,0.3367,0.8244,0.4648
+ablation_no_rmsd_with_orient,39,0.0612,0.01266,0.3354,0.8237,0.4507
+L4_posefree_with_pocket_conf,37,0.06135,0.0127,0.3341,0.8224,0.4225
+L4_posefree_plus_2ns_history,52,0.06203,0.01281,0.3273,0.8203,0.3662
+L3_posefree_contacts_only,29,0.06147,0.01263,0.3381,0.8108,0.4366
